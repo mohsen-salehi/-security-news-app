@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.env.local
+.env
+.vercel
+*.zip
+out/
+.env*.local

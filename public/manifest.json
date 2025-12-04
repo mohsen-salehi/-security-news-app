@@ -1,0 +1,9 @@
+{
+  "name": "Security News Bot",
+  "short_name": "SecNews",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#7c3aed",
+  "icons": [{"src": "/icon.png", "sizes": "192x192"}]
+}
